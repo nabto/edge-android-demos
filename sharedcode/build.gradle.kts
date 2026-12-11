@@ -7,7 +7,7 @@ plugins {
 }
 
 // We keep this here so it can be exposed to BuildConfig.
-val nabtoWrapperVersion = "3.2.0"
+val nabtoWrapperVersion = "3.3.0"
 
 android {
     compileSdk = 34
