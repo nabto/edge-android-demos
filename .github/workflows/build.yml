@@ -64,10 +64,9 @@ jobs:
           tag_name: ${{ env.VERSION_TAG }}
           name: ${{ env.VERSION_TAG }}
           files: |
-            ${{ steps.sign_app.signedReleaseFile0 }}
-            ${{ steps.sign_app.signedReleaseFile1 }}
-            # ${{ steps.sign_app.signedReleaseFile2 }}
+            ${{ steps.sign_app.outputs.signedReleaseFile0 }}
+            ${{ steps.sign_app.outputs.signedReleaseFile1 }}
           draft: true
-          prelease: false
+          prerelease: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
